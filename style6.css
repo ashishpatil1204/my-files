@@ -1,0 +1,39 @@
+.first{
+    height: 500px;
+    width: 500px;
+    display: flex;
+    align-items: center;
+    border-radius: 50%;
+    background-color: rgb(196, 114, 26);
+}
+
+
+.second{
+    height: 75px;
+    width:200px;
+    border-radius:0 0 50px 50px ;
+    background-color:rgb(143, 8, 8);
+    position: absolute;
+    top:340px;
+    left:160px;
+}
+
+.third{
+    height:60px;
+    width:40px;
+    border-radius:50%;
+    position:absolute;
+    background-color:black;
+    top:160px;
+    left:170px
+}
+
+.fourth{
+    height:60px;
+    width:40px;
+    border-radius: 50%;
+    background-color:black;
+    position:absolute;
+    top:160px;
+    left:310px;
+}

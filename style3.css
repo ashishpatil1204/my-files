@@ -1,0 +1,40 @@
+div{
+    height: 50px;
+    width: 200px;
+    text-align:center;
+    background-color: yellow;
+    margin:10px;
+}
+
+section{
+    margin-top: 100px;
+}
+
+div:nth-of-type(2n){
+    background-color: rgb(0, 255, 229);
+}
+
+div:nth-of-type(3n){
+    background-color: pink;
+}
+
+/* transform */
+
+#one{
+    transform: rotate(45deg);
+    transform: scale(1);
+}
+
+#two{
+    transform: scale(0.5,2);
+}
+#three{
+    transform: translate(100px,100px);
+}
+
+#four{
+    transform:skew(30deg)
+}
+#five{
+    box-shadow: 2px 2px 20px green;
+}
